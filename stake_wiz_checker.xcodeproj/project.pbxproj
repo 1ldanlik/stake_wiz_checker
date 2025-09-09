@@ -6,6 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		18631AD32E6F46FF0054D7C1 /* ValidatorsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18631AD22E6F46FF0054D7C1 /* ValidatorsRepository.swift */; };
+		18631AD62E6F47300054D7C1 /* ApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18631AD52E6F47300054D7C1 /* ApiClient.swift */; };
+		18631ADA2E6F49CE0054D7C1 /* Validator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18631AD92E6F49CE0054D7C1 /* Validator.swift */; };
+		18F4BBBF2E6F463E00935D2B /* ValidatorsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F4BBBE2E6F463E00935D2B /* ValidatorsListView.swift */; };
+		18F4BBC12E6F465E00935D2B /* ValidatorsListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F4BBC02E6F465E00935D2B /* ValidatorsListPresenter.swift */; };
+		18F4BBC32E6F466A00935D2B /* ValidatorsListInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F4BBC22E6F466A00935D2B /* ValidatorsListInteractor.swift */; };
+		18F4BBC52E6F467400935D2B /* ValidatorsListRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F4BBC42E6F467400935D2B /* ValidatorsListRouter.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		186AAF882E6F3A5A00CCCF66 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +34,16 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		18631AD22E6F46FF0054D7C1 /* ValidatorsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsRepository.swift; sourceTree = "<group>"; };
+		18631AD52E6F47300054D7C1 /* ApiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiClient.swift; sourceTree = "<group>"; };
+		18631AD92E6F49CE0054D7C1 /* Validator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validator.swift; sourceTree = "<group>"; };
 		186AAF772E6F3A5800CCCF66 /* stake_wiz_checker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = stake_wiz_checker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		186AAF872E6F3A5A00CCCF66 /* stake_wiz_checkerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = stake_wiz_checkerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		186AAF912E6F3A5A00CCCF66 /* stake_wiz_checkerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = stake_wiz_checkerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		18F4BBBE2E6F463E00935D2B /* ValidatorsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsListView.swift; sourceTree = "<group>"; };
+		18F4BBC02E6F465E00935D2B /* ValidatorsListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsListPresenter.swift; sourceTree = "<group>"; };
+		18F4BBC22E6F466A00935D2B /* ValidatorsListInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsListInteractor.swift; sourceTree = "<group>"; };
+		18F4BBC42E6F467400935D2B /* ValidatorsListRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsListRouter.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -72,9 +89,43 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		18631AD42E6F47200054D7C1 /* ApiClient */ = {
+			isa = PBXGroup;
+			children = (
+				18631AD52E6F47300054D7C1 /* ApiClient.swift */,
+			);
+			path = ApiClient;
+			sourceTree = "<group>";
+		};
+		18631AD72E6F49390054D7C1 /* Entities */ = {
+			isa = PBXGroup;
+			children = (
+				18631AD82E6F49B90054D7C1 /* Api */,
+			);
+			path = Entities;
+			sourceTree = "<group>";
+		};
+		18631AD82E6F49B90054D7C1 /* Api */ = {
+			isa = PBXGroup;
+			children = (
+				18631AD92E6F49CE0054D7C1 /* Validator.swift */,
+			);
+			path = Api;
+			sourceTree = "<group>";
+		};
+		18631ADB2E6F80A90054D7C1 /* New Group */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "New Group";
+			sourceTree = "<group>";
+		};
 		186AAF6E2E6F3A5800CCCF66 = {
 			isa = PBXGroup;
 			children = (
+				18631AD42E6F47200054D7C1 /* ApiClient */,
+				18F4BBC62E6F468D00935D2B /* Repositories */,
+				18F4BBBB2E6F45B500935D2B /* Modules */,
 				186AAF792E6F3A5800CCCF66 /* stake_wiz_checker */,
 				186AAF8A2E6F3A5A00CCCF66 /* stake_wiz_checkerTests */,
 				186AAF942E6F3A5A00CCCF66 /* stake_wiz_checkerUITests */,
@@ -90,6 +141,35 @@
 				186AAF912E6F3A5A00CCCF66 /* stake_wiz_checkerUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		18F4BBBB2E6F45B500935D2B /* Modules */ = {
+			isa = PBXGroup;
+			children = (
+				18F4BBBC2E6F45CB00935D2B /* ValidatorsListModule */,
+			);
+			path = Modules;
+			sourceTree = "<group>";
+		};
+		18F4BBBC2E6F45CB00935D2B /* ValidatorsListModule */ = {
+			isa = PBXGroup;
+			children = (
+				18631ADB2E6F80A90054D7C1 /* New Group */,
+				18631AD72E6F49390054D7C1 /* Entities */,
+				18F4BBBE2E6F463E00935D2B /* ValidatorsListView.swift */,
+				18F4BBC02E6F465E00935D2B /* ValidatorsListPresenter.swift */,
+				18F4BBC22E6F466A00935D2B /* ValidatorsListInteractor.swift */,
+				18F4BBC42E6F467400935D2B /* ValidatorsListRouter.swift */,
+			);
+			path = ValidatorsListModule;
+			sourceTree = "<group>";
+		};
+		18F4BBC62E6F468D00935D2B /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				18631AD22E6F46FF0054D7C1 /* ValidatorsRepository.swift */,
+			);
+			path = Repositories;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -236,6 +316,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				18631AD32E6F46FF0054D7C1 /* ValidatorsRepository.swift in Sources */,
+				18631ADA2E6F49CE0054D7C1 /* Validator.swift in Sources */,
+				18F4BBC52E6F467400935D2B /* ValidatorsListRouter.swift in Sources */,
+				18F4BBC12E6F465E00935D2B /* ValidatorsListPresenter.swift in Sources */,
+				18631AD62E6F47300054D7C1 /* ApiClient.swift in Sources */,
+				18F4BBC32E6F466A00935D2B /* ValidatorsListInteractor.swift in Sources */,
+				18F4BBBF2E6F463E00935D2B /* ValidatorsListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
