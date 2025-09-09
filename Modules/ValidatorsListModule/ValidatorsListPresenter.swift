@@ -14,6 +14,7 @@ protocol ValidatorView: AnyObject {
     func hideLoading()
 }
 
+
 class ValidatorPresenter {
     weak var vievw: ValidatorView?
     private let interactor: ValidatorInteractor
