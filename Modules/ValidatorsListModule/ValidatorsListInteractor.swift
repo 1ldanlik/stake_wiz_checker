@@ -5,22 +5,12 @@
 //  Created by Ildan on 08.09.2025.
 //
 
-import Foundation
+import Combine
 
-class ValidatorInteractor {
+class ValidatorsListInteractor {
     private let repository = ValidatorRepository()
-    var presenter: ValidatorPresenter?
-    
-    func loadValidators() {
-        repository.fetchValidators { [weak self] result in
-            DispatchQueue.main.async {
-                switch result {
-                case .success(let validators):
-                    self?.presenter?.didFetchValidators(validators)
-                case .failure(let error):
-                    self?.presenter?.didFailWithError(error)
-                }
-            }
-        }
+
+    func loadValidators() -> AnyPublisher<[Validator], Error> {
+        repository.fetchValidators()
     }
 }

@@ -5,39 +5,38 @@
 //  Created by Ildan on 08.09.2025.
 //
 
-import Foundation
+import SwiftUI
+import Combine
+import Kingfisher
 
-protocol ValidatorView: AnyObject {
-    func showValidators(_ validators: [Validator])
-    func showError(_ message: String)
-    func showLoading()
-    func hideLoading()
-}
-
-
-class ValidatorPresenter {
-    weak var vievw: ValidatorView?
-    private let interactor: ValidatorInteractor
+// MARK: - Presenter
+class ValidatorsListPresenter: ObservableObject {
+    @Published var validators: [Validator] = []
+    @Published var isLoading: Bool = false
+    @Published var errorMessage: String?
     
-    init(interactor: ValidatorInteractor) {
+    private let interactor: ValidatorsListInteractor
+    private var cancellables = Set<AnyCancellable>()
+    
+    init(interactor: ValidatorsListInteractor = ValidatorsListInteractor()) {
         self.interactor = interactor
-        self.interactor.presenter = self
+        loadValidators()
     }
     
-    // MARK: - Input from View
-    func viewDidLoad() {
-        view?.showLoading()
+    func loadValidators() {
+        isLoading = true
+        errorMessage = nil
+        
         interactor.loadValidators()
-    }
-    
-    // MARK: - Output to View
-    func didFetchValidators(_ validators: [Validator]) {
-        view?.hideLoading()
-        view?.showValidators(validators)
-    }
-    
-    func didFailWithError(_ error: Error) {
-        view?.hideLoading()
-        view?.showError(error.localizedDescription)
+            .receive(on: DispatchQueue.main)
+            .sink { [weak self] completion in
+                self?.isLoading = false
+                if case let .failure(error) = completion {
+                    self?.errorMessage = error.localizedDescription
+                }
+            } receiveValue: { [weak self] validators in
+                self?.validators = validators
+            }
+            .store(in: &cancellables)
     }
 }

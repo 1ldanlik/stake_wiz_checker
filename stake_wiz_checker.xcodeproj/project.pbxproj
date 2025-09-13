@@ -7,9 +7,13 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		180352AB2E70FD2200AFD7A1 /* ValidatorsViewProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 180352AA2E70FD2200AFD7A1 /* ValidatorsViewProtocol.swift */; };
+		1848D1C32E75FE7500EC1DE8 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 1848D1C22E75FE7500EC1DE8 /* Kingfisher */; };
+		184BBF432E7615E900EB7014 /* ValidatorCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 184BBF422E7615E900EB7014 /* ValidatorCardView.swift */; };
 		18631AD32E6F46FF0054D7C1 /* ValidatorsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18631AD22E6F46FF0054D7C1 /* ValidatorsRepository.swift */; };
 		18631AD62E6F47300054D7C1 /* ApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18631AD52E6F47300054D7C1 /* ApiClient.swift */; };
-		18631ADA2E6F49CE0054D7C1 /* Validator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18631AD92E6F49CE0054D7C1 /* Validator.swift */; };
+		18AECFD12E747E270043AF2E /* ValidatorDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18AECFD02E747E270043AF2E /* ValidatorDTO.swift */; };
+		18AECFD32E747E3B0043AF2E /* Validator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18AECFD22E747E3B0043AF2E /* Validator.swift */; };
 		18F4BBBF2E6F463E00935D2B /* ValidatorsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F4BBBE2E6F463E00935D2B /* ValidatorsListView.swift */; };
 		18F4BBC12E6F465E00935D2B /* ValidatorsListPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F4BBC02E6F465E00935D2B /* ValidatorsListPresenter.swift */; };
 		18F4BBC32E6F466A00935D2B /* ValidatorsListInteractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F4BBC22E6F466A00935D2B /* ValidatorsListInteractor.swift */; };
@@ -34,12 +38,15 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		180352AA2E70FD2200AFD7A1 /* ValidatorsViewProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsViewProtocol.swift; sourceTree = "<group>"; };
+		184BBF422E7615E900EB7014 /* ValidatorCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorCardView.swift; sourceTree = "<group>"; };
 		18631AD22E6F46FF0054D7C1 /* ValidatorsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsRepository.swift; sourceTree = "<group>"; };
 		18631AD52E6F47300054D7C1 /* ApiClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiClient.swift; sourceTree = "<group>"; };
-		18631AD92E6F49CE0054D7C1 /* Validator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validator.swift; sourceTree = "<group>"; };
 		186AAF772E6F3A5800CCCF66 /* stake_wiz_checker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = stake_wiz_checker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		186AAF872E6F3A5A00CCCF66 /* stake_wiz_checkerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = stake_wiz_checkerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		186AAF912E6F3A5A00CCCF66 /* stake_wiz_checkerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = stake_wiz_checkerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		18AECFD02E747E270043AF2E /* ValidatorDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorDTO.swift; sourceTree = "<group>"; };
+		18AECFD22E747E3B0043AF2E /* Validator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validator.swift; sourceTree = "<group>"; };
 		18F4BBBE2E6F463E00935D2B /* ValidatorsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsListView.swift; sourceTree = "<group>"; };
 		18F4BBC02E6F465E00935D2B /* ValidatorsListPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsListPresenter.swift; sourceTree = "<group>"; };
 		18F4BBC22E6F466A00935D2B /* ValidatorsListInteractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidatorsListInteractor.swift; sourceTree = "<group>"; };
@@ -69,6 +76,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1848D1C32E75FE7500EC1DE8 /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -100,24 +108,20 @@
 		18631AD72E6F49390054D7C1 /* Entities */ = {
 			isa = PBXGroup;
 			children = (
-				18631AD82E6F49B90054D7C1 /* Api */,
+				18AECFD02E747E270043AF2E /* ValidatorDTO.swift */,
+				18AECFD22E747E3B0043AF2E /* Validator.swift */,
 			);
 			path = Entities;
 			sourceTree = "<group>";
 		};
-		18631AD82E6F49B90054D7C1 /* Api */ = {
+		18631ADB2E6F80A90054D7C1 /* View */ = {
 			isa = PBXGroup;
 			children = (
-				18631AD92E6F49CE0054D7C1 /* Validator.swift */,
+				18F4BBBE2E6F463E00935D2B /* ValidatorsListView.swift */,
+				180352AA2E70FD2200AFD7A1 /* ValidatorsViewProtocol.swift */,
+				184BBF422E7615E900EB7014 /* ValidatorCardView.swift */,
 			);
-			path = Api;
-			sourceTree = "<group>";
-		};
-		18631ADB2E6F80A90054D7C1 /* New Group */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			path = "New Group";
+			path = View;
 			sourceTree = "<group>";
 		};
 		186AAF6E2E6F3A5800CCCF66 = {
@@ -154,9 +158,8 @@
 		18F4BBBC2E6F45CB00935D2B /* ValidatorsListModule */ = {
 			isa = PBXGroup;
 			children = (
-				18631ADB2E6F80A90054D7C1 /* New Group */,
+				18631ADB2E6F80A90054D7C1 /* View */,
 				18631AD72E6F49390054D7C1 /* Entities */,
-				18F4BBBE2E6F463E00935D2B /* ValidatorsListView.swift */,
 				18F4BBC02E6F465E00935D2B /* ValidatorsListPresenter.swift */,
 				18F4BBC22E6F466A00935D2B /* ValidatorsListInteractor.swift */,
 				18F4BBC42E6F467400935D2B /* ValidatorsListRouter.swift */,
@@ -192,6 +195,7 @@
 			);
 			name = stake_wiz_checker;
 			packageProductDependencies = (
+				1848D1C22E75FE7500EC1DE8 /* Kingfisher */,
 			);
 			productName = stake_wiz_checker;
 			productReference = 186AAF772E6F3A5800CCCF66 /* stake_wiz_checker.app */;
@@ -275,6 +279,9 @@
 			);
 			mainGroup = 186AAF6E2E6F3A5800CCCF66;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1848D1C12E75FE7500EC1DE8 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 186AAF782E6F3A5800CCCF66 /* Products */;
 			projectDirPath = "";
@@ -317,10 +324,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				18631AD32E6F46FF0054D7C1 /* ValidatorsRepository.swift in Sources */,
-				18631ADA2E6F49CE0054D7C1 /* Validator.swift in Sources */,
 				18F4BBC52E6F467400935D2B /* ValidatorsListRouter.swift in Sources */,
+				18AECFD12E747E270043AF2E /* ValidatorDTO.swift in Sources */,
 				18F4BBC12E6F465E00935D2B /* ValidatorsListPresenter.swift in Sources */,
+				18AECFD32E747E3B0043AF2E /* Validator.swift in Sources */,
+				180352AB2E70FD2200AFD7A1 /* ValidatorsViewProtocol.swift in Sources */,
 				18631AD62E6F47300054D7C1 /* ApiClient.swift in Sources */,
+				184BBF432E7615E900EB7014 /* ValidatorCardView.swift in Sources */,
 				18F4BBC32E6F466A00935D2B /* ValidatorsListInteractor.swift in Sources */,
 				18F4BBBF2E6F463E00935D2B /* ValidatorsListView.swift in Sources */,
 			);
@@ -639,6 +649,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1848D1C12E75FE7500EC1DE8 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1848D1C22E75FE7500EC1DE8 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1848D1C12E75FE7500EC1DE8 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 186AAF6F2E6F3A5800CCCF66 /* Project object */;
 }

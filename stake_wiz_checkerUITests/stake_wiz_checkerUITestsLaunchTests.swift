@@ -8,7 +8,6 @@
 import XCTest
 
 final class stake_wiz_checkerUITestsLaunchTests: XCTestCase {
-
     override class var runsForEachTargetApplicationUIConfiguration: Bool {
         true
     }
